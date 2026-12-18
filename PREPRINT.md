@@ -3,7 +3,7 @@
 **Author:** Benjamin Stanley Frohman  
 **Copyright:** (c) 2026 Benjamin Stanley Frohman  
 **License:** Apache-2.0  
-**Status:** problem statement and bookkeeping. Correlators of F are not computed.
+Problem statement and bookkeeping for mixed-sector FJRW correlators of F (correlators of F are not computed here).
 
 ## Who Guéré is
 
